@@ -1,0 +1,6 @@
+{
+  "name": "Basic English 4 - Gamified English Quiz",
+  "description": "Interactive elementary school English learning app with gamified quizzes, rewards, audio pronunciation, and AI exercises based on Basic English 4 Lesson 1.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
